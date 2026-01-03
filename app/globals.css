@@ -1,0 +1,192 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* RGB format for Tailwind opacity support */
+  --background: 252 252 252;
+  --foreground: 23 23 23;
+  --card: 255 255 255;
+  --card-foreground: 23 23 23;
+  --popover: 255 255 255;
+  --popover-foreground: 23 23 23;
+  --primary: 27 72 97;
+  --primary-foreground: 252 252 252;
+  --secondary: 212 160 23;
+  --secondary-foreground: 255 255 255;
+  --muted: 112 158 177;
+  --muted-foreground: 27 72 97;
+  --accent: 112 158 177;
+  --accent-foreground: 23 23 23;
+  --destructive: 220 38 38;
+  --destructive-foreground: 252 252 252;
+  --border: 214 228 235;
+  --input: 232 241 245;
+  --ring: 27 72 97;
+  --radius: 0.625rem;
+
+  /* Fixed colors */
+  --whatsapp: #25D366;
+}
+
+.dark {
+  --background: 30 41 59;
+  --foreground: 241 245 249;
+  --card: 38 50 68;
+  --card-foreground: 241 245 249;
+  --popover: 38 50 68;
+  --popover-foreground: 241 245 249;
+  --primary: 112 158 177;
+  --primary-foreground: 23 23 23;
+  --secondary: 212 160 23;
+  --secondary-foreground: 23 23 23;
+  --muted: 71 85 105;
+  --muted-foreground: 112 158 177;
+  --accent: 112 158 177;
+  --accent-foreground: 23 23 23;
+  --destructive: 220 38 38;
+  --destructive-foreground: 241 245 249;
+  --border: 71 85 105;
+  --input: 71 85 105;
+  --ring: 112 158 177;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Rubik", -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body, html {
+  overflow-x: hidden;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.8s ease-out;
+}
+
+/* Hover effects */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #1b4861 0%, #79b6a4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e8f1f5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #709eb1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1b4861;
+}
+
+/* Star rating */
+.stars {
+  color: #f59e0b;
+  letter-spacing: 2px;
+}
+
+/* Taller card highlight on anchor */
+.taller-card.highlighted {
+  animation: pulse-highlight 2s ease-out;
+  box-shadow: 0 0 0 4px rgb(var(--primary));
+}
+
+@keyframes pulse-highlight {
+  0% {
+    box-shadow: 0 0 0 0 rgba(27, 72, 97, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(27, 72, 97, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 4px rgb(var(--primary));
+  }
+}
+
+/* Map styles */
+.map-container {
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* WhatsApp button */
+.btn-whatsapp {
+  background-color: #25D366;
+  color: white;
+}
+
+.btn-whatsapp:hover {
+  background-color: #128C7E;
+}
+
+/* Service tags */
+.service-tag {
+  @apply inline-block px-2 py-1 text-xs font-medium rounded-full bg-primary/10 text-primary;
+}
+
+/* Badge top rated */
+.badge-top {
+  @apply absolute top-3 left-3 px-2 py-1 text-xs font-bold rounded-full bg-secondary text-white;
+}
