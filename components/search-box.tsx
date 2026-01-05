@@ -67,7 +67,7 @@ function SearchInput({
 }: {
   onQueryChange: (query: string) => void;
   onFocus: () => void;
-  inputRef: React.RefObject<HTMLInputElement | null>;
+  inputRef: React.RefObject<HTMLInputElement>;
 }) {
   const { query, refine, clear } = useSearchBox();
 
@@ -182,7 +182,7 @@ function SearchResults({
 export function SearchBox() {
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState("");
-  const inputRef = useRef<HTMLInputElement | null>(null);
+  const inputRef = useRef<HTMLInputElement>(null!);
   const containerRef = useRef<HTMLDivElement>(null);
   const router = useRouter();
 
