@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { SearchBox } from "@/components/search-box";
 import { zonasCompletas, serviciosCompletos } from "@/data/dummy-data";
-import { MapPin, Star, ArrowRight } from "lucide-react";
+import { MapPin, Star, ArrowRight, History, ShieldCheck, MessageCircle } from "lucide-react";
 
 export default function HomePage() {
   return (
@@ -43,6 +43,60 @@ export default function HomePage() {
               <div className="text-center">
                 <div className="font-heading text-3xl font-bold text-primary">4.6</div>
                 <div className="text-sm text-muted-foreground">Rating promedio</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Benefits Section */}
+        <section className="py-16">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <div className="text-center mb-12">
+                <h2 className="font-heading text-2xl lg:text-3xl font-bold mb-4">
+                  En redgestioncar.com puedes
+                </h2>
+                <p className="text-muted-foreground">
+                  Todo lo que necesitas para cuidar tu auto en un solo lugar
+                </p>
+              </div>
+
+              <div className="grid md:grid-cols-3 gap-8">
+                <div className="text-center p-6">
+                  <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
+                    <History className="w-7 h-7 text-primary" />
+                  </div>
+                  <h3 className="font-heading text-lg font-semibold mb-2">
+                    Historia de tu auto
+                  </h3>
+                  <p className="text-muted-foreground text-sm">
+                    Accede al historial completo de mantenciones y reparaciones de tu vehículo
+                  </p>
+                </div>
+
+                <div className="text-center p-6">
+                  <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
+                    <ShieldCheck className="w-7 h-7 text-primary" />
+                  </div>
+                  <h3 className="font-heading text-lg font-semibold mb-2">
+                    Talleres certificados
+                  </h3>
+                  <p className="text-muted-foreground text-sm">
+                    Elige talleres con certificación operacional de Gestioncar para mayor confianza
+                  </p>
+                </div>
+
+                <div className="text-center p-6">
+                  <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
+                    <MessageCircle className="w-7 h-7 text-primary" />
+                  </div>
+                  <h3 className="font-heading text-lg font-semibold mb-2">
+                    Comunicación directa
+                  </h3>
+                  <p className="text-muted-foreground text-sm">
+                    Mantén comunicación constante con tu taller sobre el estado de tu auto
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -202,7 +256,7 @@ export default function HomePage() {
                 ))}
               </div>
               <blockquote className="text-xl lg:text-2xl text-foreground mb-6">
-                &quot;Encontré un excelente taller cerca de mi casa gracias a GestionCar.
+                &quot;Encontré un excelente taller cerca de mi casa gracias a RedGestioncar.
                 Las reseñas me ayudaron a elegir bien y el agendamiento online fue súper fácil.&quot;
               </blockquote>
               <div className="font-medium">Carlos Muñoz</div>
@@ -218,7 +272,7 @@ export default function HomePage() {
               ¿Eres dueño de un taller?
             </h2>
             <p className="text-primary-foreground/80 mb-8 max-w-xl mx-auto">
-              Únete a GestionCar y recibe más clientes. Sistema de agendamiento,
+              Únete a RedGestioncar y recibe más clientes. Sistema de agendamiento,
               gestión de clientes y mucho más.
             </p>
             <Button size="lg" variant="secondary" asChild>

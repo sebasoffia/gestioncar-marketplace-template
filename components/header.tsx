@@ -16,7 +16,7 @@ export function Header() {
           <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center">
             <Car className="w-6 h-6 text-primary-foreground" />
           </div>
-          <span className="font-heading text-xl font-bold">GestionCar</span>
+          <span className="font-heading text-xl font-bold">RedGestioncar</span>
         </Link>
 
         {/* Desktop Navigation */}

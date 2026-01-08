@@ -15,7 +15,7 @@ export function Footer() {
               <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center">
                 <Car className="w-6 h-6 text-primary-foreground" />
               </div>
-              <span className="font-heading text-xl font-bold">GestionCar</span>
+              <span className="font-heading text-xl font-bold">RedGestioncar</span>
             </Link>
             <p className="text-sm opacity-80">
               Encuentra los mejores talleres mecánicos cerca de ti. Compara precios, lee reseñas y agenda online.
@@ -56,9 +56,9 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* GestionCar */}
+          {/* RedGestioncar */}
           <div>
-            <h4 className="font-heading text-lg font-semibold mb-4">GestionCar</h4>
+            <h4 className="font-heading text-lg font-semibold mb-4">RedGestioncar</h4>
             <ul className="space-y-2">
               <li>
                 <a
@@ -106,7 +106,7 @@ export function Footer() {
 
         <div className="border-t border-background/20 mt-8 pt-8 text-center">
           <p className="text-sm opacity-60">
-            © {currentYear} GestionCar. Todos los derechos reservados.
+            © {currentYear} RedGestioncar. Todos los derechos reservados.
           </p>
         </div>
       </div>

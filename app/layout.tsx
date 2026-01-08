@@ -14,7 +14,7 @@ const rubik = Rubik({
 });
 
 export const metadata: Metadata = {
-  title: "Talleres Mecánicos | GestionCar",
+  title: "Talleres Mecánicos | RedGestioncar",
   description: "Encuentra los mejores talleres mecánicos cerca de ti. Compara precios, lee reseñas y agenda tu hora online.",
 };
 
